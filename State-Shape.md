@@ -1,5 +1,4 @@
-``
- store = {
+` store = {
   session: {},
   spots: {
     allSpots: {
@@ -53,5 +52,4 @@
       },
       optionalOrderedList: [],
     },
-  },
-``
+  },`
